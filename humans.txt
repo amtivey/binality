@@ -7,7 +7,7 @@
 
 # THANKS
 
-    A M Tivey
+    Mat Tivey
 
 # TECHNOLOGY COLOPHON
 
