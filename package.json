@@ -4,7 +4,7 @@
   "description": "Binality binaural-beats app (static web app + Capacitor mobile wrapper)",
   "private": true,
   "license": "MIT",
-  "author": "Alexis Matthew Tivey",
+  "author": "Mat Tivey",
   "engines": {
     "node": ">=22"
   },
